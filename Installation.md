@@ -3,7 +3,6 @@ Before installing the OBS GoXLR Fader Sync Plugin, ensure you have the following
 
 * <b>OBS Studio:</b> Version 30.0 or later.
 * <b>GoXLR Utility:</b> Version 1.0.0 or later.
-* <b><a href="https://dotnet.microsoft.com/en-us/download/dotnet/8.0#runtime-desktop-8.0.5">.NET Runtime</a>:</b> Version 8.0 or later.
 
 Please note that while the plugin may work with some older versions of OBS Studio and GoXLR Utility, it was tested and developed with the above versions in mind.
 
