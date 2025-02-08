@@ -10,9 +10,9 @@ Please note that while the plugin may work with some older versions of OBS Studi
 Follow these steps to install the plugin:
 
 1. Download the Plugin from the <a href="https://github.com/parzival-space/obs-goxlr-fader-sync-plugin/releases">Releases</a> section of the GitHub repository.
-2. Choose the appropriate binary for your operating system (the .dll-File for Windows or the .so-File for Linux).
-3. Copy the downloaded file into the appropriate plugin directory:
-   * <b>Windows:</b> ``C:\Program Files\obs-studio\obs-plugins\64bit``
+2. Choose the appropriate archive for your operating system.
+3. Open the downloaded file and place the ``FaderSyncPlugin`` directory into your plugins directory:
+   * <b>Windows:</b> ``C:\ProgramData\obs-studio\plugins\``
    * <b>Linux:</b> ``~/.config/obs-studio/plugins``
    * You may need to manually create the directory if it doesn't exist.
 4. If OBS Studio is running, restart it to load the newly installed plugin.
