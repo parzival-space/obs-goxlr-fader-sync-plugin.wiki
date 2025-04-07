@@ -19,3 +19,5 @@ The plugin requires configuration of two options for each audio source to be syn
 * <b>Device Serial:</b> This parameter allows you to specify the GoXLR device you want to synchronize with. You can find your device serial in the GoXLR Utility.
 
 * <b>Channel Name:</b> The channel name of the GoXLR channel you want to synchronize with.
+
+![image](https://github.com/user-attachments/assets/f545cf47-eec5-4465-96c3-f5aa2f0e62e2)
